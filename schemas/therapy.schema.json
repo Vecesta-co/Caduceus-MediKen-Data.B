@@ -1,0 +1,159 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/vecesta-co/mediken/schemas/therapy.schema.json",
+  "title": "MediKen Therapy Schema",
+  "description": "Constructed and Owned by Vecêstá.co",
+  "attribution": "Constructed and Owned by Vecêstá.co",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "tradition",
+    "theoretical_model",
+    "core_mechanisms",
+    "session_structure",
+    "target_disorders",
+    "evidence_base",
+    "attribution"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "abbreviation": {
+      "type": "string"
+    },
+    "tradition": {
+      "type": "string",
+      "enum": [
+        "cognitive_behavioral",
+        "psychodynamic",
+        "humanistic_existential",
+        "systemic",
+        "somatic",
+        "integrative",
+        "pharmacological",
+        "mindfulness_based",
+        "other"
+      ]
+    },
+    "originator": {
+      "type": "string"
+    },
+    "year_developed": {
+      "type": "integer"
+    },
+    "theoretical_model": {
+      "type": "string",
+      "minLength": 100
+    },
+    "core_mechanisms": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "key_techniques": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "session_structure": {
+      "type": "object",
+      "properties": {
+        "typical_duration_weeks": {
+          "type": "string"
+        },
+        "session_frequency": {
+          "type": "string"
+        },
+        "session_length_minutes": {
+          "type": "integer"
+        },
+        "format": {
+          "type": "string",
+          "enum": [
+            "individual",
+            "group",
+            "family",
+            "couples",
+            "self-guided",
+            "all"
+          ]
+        },
+        "phases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "target_disorders": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "contraindications": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_base": {
+      "type": "object",
+      "properties": {
+        "overall_evidence_quality": {
+          "type": "string"
+        },
+        "condition_specific_evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "condition": {
+                "type": "string"
+              },
+              "effect_size": {
+                "type": "string"
+              },
+              "evidence_level": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "key_meta_analyses": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "body_based_components": {
+      "type": "boolean"
+    },
+    "cultural_adaptations": {
+      "type": "string"
+    },
+    "integration_with_pharmacotherapy": {
+      "type": "string"
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "attribution": {
+      "type": "string",
+      "const": "Constructed and Owned by Vecêstá.co"
+    }
+  }
+}

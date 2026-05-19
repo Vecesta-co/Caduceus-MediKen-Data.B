@@ -1,0 +1,24 @@
+{
+  "attribution": "Constructed and Owned by Vecêstá.co",
+  "therapies": [
+    {
+      "id": "THR-CBT-0001",
+      "name": "Cognitive Behavioral Therapy",
+      "tradition": "cognitive_behavioral",
+      "theoretical_model": "The Cognitive Model posits that emotional distress is driven by maladaptive interpretations of events. By identifying and restructuring these thoughts, individuals can achieve significant emotional and behavioral change.",
+      "core_mechanisms": ["Cognitive Restructuring", "Behavioral Activation", "Exposure"],
+      "session_structure": {
+        "typical_duration_weeks": "12-20",
+        "session_frequency": "Weekly",
+        "session_length_minutes": 50,
+        "format": "individual",
+        "phases": ["Assessment", "Skill Building", "Relapse Prevention"]
+      },
+      "target_disorders": ["Depression", "Anxiety", "OCD"],
+      "evidence_base": {
+        "overall_evidence_quality": "Strong (Gold Standard)"
+      },
+      "attribution": "Constructed and Owned by Vecêstá.co"
+    }
+  ]
+}

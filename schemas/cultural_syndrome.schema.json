@@ -1,0 +1,57 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/vecesta-co/mediken/schemas/cultural_syndrome.schema.json",
+  "title": "MediKen Cultural Syndrome Schema",
+  "description": "Constructed and Owned by Vecêstá.co",
+  "attribution": "Constructed and Owned by Vecêstá.co",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "culture_of_origin",
+    "phenomenology",
+    "attribution"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "culture_of_origin": {
+      "type": "string"
+    },
+    "emic_term": {
+      "type": "string"
+    },
+    "english_translation": {
+      "type": "string"
+    },
+    "prevalence_region": {
+      "type": "string"
+    },
+    "phenomenology": {
+      "type": "string"
+    },
+    "etiological_beliefs": {
+      "type": "string"
+    },
+    "nearest_dsm_analog": {
+      "type": "string"
+    },
+    "treatment_considerations": {
+      "type": "string"
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "attribution": {
+      "type": "string",
+      "const": "Constructed and Owned by Vecêstá.co"
+    }
+  }
+}

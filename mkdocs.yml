@@ -1,0 +1,105 @@
+# Constructed and Owned by Vecêstá.co
+site_name: "MediKen — Constructed and Owned by Vecêstá&#8203;.co"
+site_author: Vecêstá&#8203;.co (a solo company run by Vansh Dhawan)
+site_description: "The world's most comprehensive open-source psycho-medical knowledge base."
+copyright: "Constructed and Owned by Vecêstá&#8203;.co (a solo company run by Vansh Dhawan)"
+
+theme:
+  name: material
+  palette:
+    primary: teal
+    accent: amber
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+extra_css:
+  - docs/stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Governance:
+      - Attribution: ATTRIBUTION.md
+      - Contributing: CONTRIBUTING.md
+      - License: LICENSE
+      - Citation: CITATION.cff
+  - Neuroscience:
+      - Neurotransmitters:
+          - Dopamine: knowledge/neuroscience/neurotransmitters/dopamine.md
+          - Serotonin: knowledge/neuroscience/neurotransmitters/serotonin.md
+          - Norepinephrine: knowledge/neuroscience/neurotransmitters/norepinephrine.md
+          - GABA: knowledge/neuroscience/neurotransmitters/gaba.md
+          - Glutamate: knowledge/neuroscience/neurotransmitters/glutamate.md
+          - Acetylcholine: knowledge/neuroscience/neurotransmitters/acetylcholine.md
+          - Endocannabinoids: knowledge/neuroscience/neurotransmitters/endocannabinoids.md
+          - Endogenous Opioids: knowledge/neuroscience/neurotransmitters/endogenous_opioids.md
+      - Brain Regions:
+          - Prefrontal Cortex: knowledge/neuroscience/brain_regions/prefrontal_cortex.md
+          - Amygdala: knowledge/neuroscience/brain_regions/amygdala.md
+          - Hippocampus: knowledge/neuroscience/brain_regions/hippocampus.md
+          - Anterior Cingulate Cortex: knowledge/neuroscience/brain_regions/anterior_cingulate_cortex.md
+          - Insula: knowledge/neuroscience/brain_regions/insula.md
+          - Basal Ganglia: knowledge/neuroscience/brain_regions/basal_ganglia.md
+          - Default Mode Network: knowledge/neuroscience/brain_regions/default_mode_network.md
+      - Body-Brain Pathways:
+          - Gut-Brain Axis: knowledge/neuroscience/body_brain_pathways/gut_brain_axis.md
+          - HPA Axis: knowledge/neuroscience/body_brain_pathways/hpa_axis.md
+          - Vagus Nerve: knowledge/neuroscience/body_brain_pathways/vagus_nerve.md
+  - Psychology:
+      - Clinical Psychology:
+          - Major Depressive Disorder: knowledge/psychology/clinical_psychology/disorders/mood_disorders/major_depressive_disorder.md
+          - Bipolar I Disorder: knowledge/psychology/clinical_psychology/disorders/mood_disorders/bipolar_i_disorder.md
+          - Bipolar II Disorder: knowledge/psychology/clinical_psychology/disorders/mood_disorders/bipolar_ii_disorder.md
+          - Persistent Depressive Disorder: knowledge/psychology/clinical_psychology/disorders/mood_disorders/persistent_depressive_disorder.md
+          - Generalized Anxiety Disorder: knowledge/psychology/clinical_psychology/disorders/anxiety_disorders/generalized_anxiety_disorder.md
+          - Panic Disorder: knowledge/psychology/clinical_psychology/disorders/anxiety_disorders/panic_disorder.md
+          - Social Anxiety Disorder: knowledge/psychology/clinical_psychology/disorders/anxiety_disorders/social_anxiety_disorder.md
+          - Specific Phobia: knowledge/psychology/clinical_psychology/disorders/anxiety_disorders/specific_phobia.md
+          - PTSD: knowledge/psychology/clinical_psychology/disorders/trauma_and_stressor/ptsd.md
+          - Complex PTSD: knowledge/psychology/clinical_psychology/disorders/trauma_and_stressor/complex_ptsd.md
+          - Schizophrenia: knowledge/psychology/clinical_psychology/disorders/psychotic_disorders/schizophrenia.md
+          - Schizoaffective Disorder: knowledge/psychology/clinical_psychology/disorders/psychotic_disorders/schizoaffective_disorder.md
+          - OCD: knowledge/psychology/clinical_psychology/disorders/ocd_spectrum/ocd.md
+          - Body Dysmorphic Disorder: knowledge/psychology/clinical_psychology/disorders/ocd_spectrum/body_dysmorphic_disorder.md
+          - Anorexia Nervosa: knowledge/psychology/clinical_psychology/disorders/eating_disorders/anorexia_nervosa.md
+          - Bulimia Nervosa: knowledge/psychology/clinical_psychology/disorders/eating_disorders/bulimia_nervosa.md
+          - Binge Eating Disorder: knowledge/psychology/clinical_psychology/disorders/eating_disorders/binge_eating_disorder.md
+          - Autism Spectrum Disorder: knowledge/psychology/clinical_psychology/disorders/neurodevelopmental/autism_spectrum_disorder.md
+          - ADHD: knowledge/psychology/clinical_psychology/disorders/neurodevelopmental/adhd.md
+          - Borderline Personality Disorder: knowledge/psychology/clinical_psychology/disorders/personality_disorders/borderline_personality_disorder.md
+          - Narcissistic Personality Disorder: knowledge/psychology/clinical_psychology/disorders/personality_disorders/narcissistic_personality_disorder.md
+          - Antisocial Personality Disorder: knowledge/psychology/clinical_psychology/disorders/personality_disorders/antisocial_personality_disorder.md
+          - Addiction Neuroscience: knowledge/psychology/clinical_psychology/disorders/substance_use/addiction_neuroscience.md
+          - Alcohol Use Disorder: knowledge/psychology/clinical_psychology/disorders/substance_use/alcohol_use_disorder.md
+          - Dissociative Identity Disorder: knowledge/psychology/clinical_psychology/disorders/dissociative_disorders/dissociative_identity_disorder.md
+          - Insomnia Disorder: knowledge/psychology/clinical_psychology/disorders/sleep_wake_disorders/insomnia_disorder.md
+          - Alzheimer's Disease: knowledge/psychology/clinical_psychology/disorders/neurocognitive/alzheimers_disease.md
+      - Body Psychology:
+          - Polyvagal Theory: knowledge/psychology/body_psychology/polyvagal_theory.md
+          - Trauma Physiology: knowledge/psychology/body_psychology/trauma_physiology.md
+          - Gut Microbiome: knowledge/psychology/body_psychology/gut_microbiome_mental_health.md
+          - Exercise Neuroscience: knowledge/psychology/body_psychology/exercise_neuroscience.md
+          - Sleep Psychology: knowledge/psychology/body_psychology/sleep_psychology.md
+      - Suicidology:
+          - Risk Assessment: knowledge/psychology/clinical_psychology/suicidology/risk_assessment.md
+  - Therapies:
+      - CBT: knowledge/therapies/cbt.md
+      - DBT: knowledge/therapies/dbt.md
+      - ACT: knowledge/therapies/act.md
+      - EMDR: knowledge/therapies/emdr.md
+      - Psychodynamic Therapy: knowledge/therapies/psychodynamic_therapy.md
+      - Schema Therapy: knowledge/therapies/schema_therapy.md
+      - Somatic Experiencing: knowledge/therapies/somatic_experiencing.md
+      - Pharmacotherapy:
+          - SSRI Class: knowledge/therapies/pharmacotherapy/ssri_class.md

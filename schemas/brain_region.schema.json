@@ -1,0 +1,83 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/vecesta-co/mediken/schemas/brain_region.schema.json",
+  "title": "MediKen Brain Region Schema",
+  "description": "Constructed and Owned by Vecêstá.co",
+  "attribution": "Constructed and Owned by Vecêstá.co",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "lobes_system",
+    "primary_functions",
+    "connected_regions",
+    "psychological_roles",
+    "attribution"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "lobes_system": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "primary_functions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "connected_regions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "neurotransmitter_systems": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "psychological_roles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "disorders_implicated": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "imaging_findings": {
+      "type": "string"
+    },
+    "clinical_relevance": {
+      "type": "string"
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "attribution": {
+      "type": "string",
+      "const": "Constructed and Owned by Vecêstá.co"
+    }
+  }
+}

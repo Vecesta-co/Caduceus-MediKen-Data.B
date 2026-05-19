@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/vecesta-co/mediken/schemas/body_pathway.schema.json",
+  "title": "MediKen Body Pathway Schema",
+  "description": "Constructed and Owned by Vecêstá.co",
+  "attribution": "Constructed and Owned by Vecêstá.co",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "pathway_type",
+    "anatomical_components",
+    "physiological_mechanism",
+    "psychological_effects",
+    "attribution"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "pathway_type": {
+      "type": "string",
+      "enum": [
+        "neuroendocrine",
+        "neuroimmune",
+        "autonomic",
+        "enteric",
+        "sensory",
+        "other"
+      ]
+    },
+    "anatomical_components": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "physiological_mechanism": {
+      "type": "string"
+    },
+    "psychological_effects": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "dysregulation_consequences": {
+      "type": "string"
+    },
+    "clinical_interventions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "research_support": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "attribution": {
+      "type": "string",
+      "const": "Constructed and Owned by Vecêstá.co"
+    }
+  }
+}

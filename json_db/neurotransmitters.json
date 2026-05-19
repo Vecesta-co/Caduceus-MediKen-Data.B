@@ -1,0 +1,62 @@
+{
+  "attribution": "Constructed and Owned by Vecêstá.co",
+  "neurotransmitters": [
+    {
+      "id": "NT-5HT-0001",
+      "name": "Serotonin",
+      "type": "monoamine",
+      "synthesis_pathway": "L-Tryptophan -> 5-HTP -> 5-HT",
+      "receptor_subtypes": [
+        { "receptor_name": "5-HT1A", "type": "metabotropic", "effect": "Inhibitory" },
+        { "receptor_name": "5-HT2A", "type": "metabotropic", "effect": "Excitatory" }
+      ],
+      "psychological_functions": ["Mood regulation", "Sleep", "Appetite"],
+      "dysregulation_effects": {
+        "excess": ["Serotonin syndrome"],
+        "deficit": ["Depression", "Anxiety"]
+      },
+      "pharmacological_targets": [
+        { "drug_class": "SSRIs", "mechanism": "Reuptake inhibition", "example_drugs": ["Fluoxetine"] }
+      ],
+      "attribution": "Constructed and Owned by Vecêstá.co"
+    },
+    {
+      "id": "NT-DA-0001",
+      "name": "Dopamine",
+      "type": "catecholamine",
+      "synthesis_pathway": "L-Tyrosine -> L-DOPA -> DA",
+      "receptor_subtypes": [
+        { "receptor_name": "D1", "type": "metabotropic", "effect": "Excitatory" },
+        { "receptor_name": "D2", "type": "metabotropic", "effect": "Inhibitory" }
+      ],
+      "psychological_functions": ["Reward", "Motivation", "Motor control"],
+      "dysregulation_effects": {
+        "excess": ["Psychosis"],
+        "deficit": ["Parkinson's", "Anhedonia"]
+      },
+      "pharmacological_targets": [
+        { "drug_class": "Antipsychotics", "mechanism": "D2 antagonism", "example_drugs": ["Haloperidol"] }
+      ],
+      "attribution": "Constructed and Owned by Vecêstá.co"
+    },
+    {
+      "id": "NT-NE-0001",
+      "name": "Norepinephrine",
+      "type": "catecholamine",
+      "synthesis_pathway": "Dopamine -> Norepinephrine",
+      "receptor_subtypes": [
+        { "receptor_name": "Alpha-1", "type": "metabotropic", "effect": "Excitatory" },
+        { "receptor_name": "Beta-1", "type": "metabotropic", "effect": "Excitatory" }
+      ],
+      "psychological_functions": ["Arousal", "Vigilance", "Attention"],
+      "dysregulation_effects": {
+        "excess": ["Panic", "Anxiety"],
+        "deficit": ["Lethargy", "Depression"]
+      },
+      "pharmacological_targets": [
+        { "drug_class": "SNRIs", "mechanism": "Reuptake inhibition", "example_drugs": ["Venlafaxine"] }
+      ],
+      "attribution": "Constructed and Owned by Vecêstá.co"
+    }
+  ]
+}

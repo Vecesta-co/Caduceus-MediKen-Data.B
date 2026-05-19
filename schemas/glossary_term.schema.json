@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/vecesta-co/mediken/schemas/glossary_term.schema.json",
+  "title": "MediKen Glossary Term Schema",
+  "description": "Constructed and Owned by Vecêstá.co",
+  "attribution": "Constructed and Owned by Vecêstá.co",
+  "type": "object",
+  "required": [
+    "id",
+    "term",
+    "plain_language_definition",
+    "technical_definition",
+    "attribution"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "term": {
+      "type": "string"
+    },
+    "pronunciation": {
+      "type": "string"
+    },
+    "etymology": {
+      "type": "string"
+    },
+    "plain_language_definition": {
+      "type": "string"
+    },
+    "technical_definition": {
+      "type": "string"
+    },
+    "context": {
+      "type": "string",
+      "enum": [
+        "clinical",
+        "neuroscience",
+        "research",
+        "general"
+      ]
+    },
+    "related_terms": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "module_references": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "attribution": {
+      "type": "string",
+      "const": "Constructed and Owned by Vecêstá.co"
+    }
+  }
+}

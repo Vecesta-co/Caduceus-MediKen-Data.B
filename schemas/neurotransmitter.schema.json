@@ -1,0 +1,154 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/vecesta-co/mediken/schemas/neurotransmitter.schema.json",
+  "title": "MediKen Neurotransmitter Schema",
+  "description": "Constructed and Owned by Vecêstá.co",
+  "attribution": "Constructed and Owned by Vecêstá.co",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "type",
+    "synthesis_pathway",
+    "receptor_subtypes",
+    "psychological_functions",
+    "dysregulation_effects",
+    "pharmacological_targets",
+    "attribution"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "monoamine",
+        "catecholamine",
+        "amino_acid",
+        "peptide",
+        "endocannabinoid",
+        "acetylcholine",
+        "purine",
+        "other"
+      ]
+    },
+    "synthesis_pathway": {
+      "type": "string"
+    },
+    "precursor": {
+      "type": "string"
+    },
+    "synthesis_enzyme": {
+      "type": "string"
+    },
+    "degradation_enzyme": {
+      "type": "string"
+    },
+    "reuptake_transporter": {
+      "type": "string"
+    },
+    "primary_brain_regions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "receptor_subtypes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "receptor_name": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "ionotropic",
+              "metabotropic",
+              "GPCR"
+            ]
+          },
+          "location": {
+            "type": "string"
+          },
+          "effect": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "psychological_functions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "dysregulation_effects": {
+      "type": "object",
+      "properties": {
+        "excess": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "deficit": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "associated_disorders": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pharmacological_targets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "drug_class": {
+            "type": "string"
+          },
+          "mechanism": {
+            "type": "string"
+          },
+          "example_drugs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "body_brain_connections": {
+      "type": "string"
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "attribution": {
+      "type": "string",
+      "const": "Constructed and Owned by Vecêstá.co"
+    }
+  }
+}

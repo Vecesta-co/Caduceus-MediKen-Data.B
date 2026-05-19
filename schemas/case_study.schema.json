@@ -1,0 +1,158 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/vecesta-co/mediken/schemas/case_study.schema.json",
+  "title": "MediKen Case Study Schema",
+  "description": "Constructed and Owned by Vecêstá.co",
+  "attribution": "Constructed and Owned by Vecêstá.co",
+  "type": "object",
+  "required": [
+    "id",
+    "pseudonym",
+    "presenting_problem",
+    "biopsychosocial_formulation",
+    "diagnosis",
+    "treatment_plan",
+    "session_progression",
+    "outcome",
+    "clinical_lessons",
+    "attribution"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "pseudonym": {
+      "type": "string"
+    },
+    "demographic_summary": {
+      "type": "object",
+      "properties": {
+        "age_range": {
+          "type": "string"
+        },
+        "gender_identity": {
+          "type": "string"
+        },
+        "cultural_background": {
+          "type": "string"
+        },
+        "occupational_context": {
+          "type": "string"
+        }
+      }
+    },
+    "presenting_problem": {
+      "type": "string",
+      "minLength": 200
+    },
+    "history": {
+      "type": "object",
+      "properties": {
+        "psychiatric_history": {
+          "type": "string"
+        },
+        "family_psychiatric_history": {
+          "type": "string"
+        },
+        "trauma_history": {
+          "type": "string"
+        },
+        "medical_history": {
+          "type": "string"
+        },
+        "developmental_history": {
+          "type": "string"
+        },
+        "social_history": {
+          "type": "string"
+        }
+      }
+    },
+    "mental_status_summary": {
+      "type": "string"
+    },
+    "biopsychosocial_formulation": {
+      "type": "object",
+      "properties": {
+        "biological_factors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "psychological_factors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "social_factors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "predisposing": {
+          "type": "string"
+        },
+        "precipitating": {
+          "type": "string"
+        },
+        "perpetuating": {
+          "type": "string"
+        },
+        "protective": {
+          "type": "string"
+        }
+      }
+    },
+    "diagnosis": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "treatment_plan": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "session_progression": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "session_number": {
+            "type": "integer"
+          },
+          "key_interventions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "client_response": {
+            "type": "string"
+          },
+          "clinical_observations": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "outcome": {
+      "type": "string"
+    },
+    "clinical_lessons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "attribution": {
+      "type": "string",
+      "const": "Constructed and Owned by Vecêstá.co"
+    }
+  }
+}

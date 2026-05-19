@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv
+venv/
+ENV/
+
+# Build artifacts
+site/
+corpus.jsonl
+cross_reference_index.json
+rag_index.json
+*.npy
+corpus_metadata.json
+
+# Local IDE folders
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+
+# Instruction Sheets (Optional - ignored for clean repo)
+MediKen or Caduceus.os(Information Sheet).txt

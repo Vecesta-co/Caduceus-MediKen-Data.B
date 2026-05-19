@@ -1,0 +1,291 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/vecesta-co/mediken/schemas/disorder.schema.json",
+  "title": "MediKen Disorder Schema",
+  "description": "Structured schema for psycho-medical disorder entries. Constructed and Owned by Vecêstá.co",
+  "attribution": "Constructed and Owned by Vecêstá.co",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "icd11_code",
+    "category",
+    "description",
+    "diagnostic_criteria_summary",
+    "epidemiology",
+    "etiology",
+    "neuroscience_correlates",
+    "symptoms",
+    "differential_diagnosis",
+    "treatments",
+    "prognosis",
+    "cultural_considerations",
+    "references",
+    "related_modules",
+    "attribution"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^DIS-[A-Z]{3,4}-[0-9]{4}$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "icd11_code": {
+      "type": "string"
+    },
+    "dsm5tr_category": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "subcategory": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 200
+    },
+    "plain_language_summary": {
+      "type": "string",
+      "minLength": 100
+    },
+    "diagnostic_criteria_summary": {
+      "type": "object",
+      "properties": {
+        "duration_requirement": {
+          "type": "string"
+        },
+        "core_features": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "exclusion_criteria": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "epidemiology": {
+      "type": "object",
+      "properties": {
+        "global_prevalence": {
+          "type": "string"
+        },
+        "lifetime_prevalence": {
+          "type": "string"
+        },
+        "gender_ratio": {
+          "type": "string"
+        },
+        "typical_age_of_onset": {
+          "type": "string"
+        },
+        "cultural_variation_notes": {
+          "type": "string"
+        }
+      }
+    },
+    "etiology": {
+      "type": "object",
+      "properties": {
+        "biological": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "psychological": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "social": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "heritability_estimate": {
+          "type": "string"
+        }
+      }
+    },
+    "neuroscience_correlates": {
+      "type": "object",
+      "properties": {
+        "brain_regions_implicated": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "neurotransmitter_systems": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "neuroimaging_findings": {
+          "type": "string"
+        },
+        "genetic_markers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "symptoms": {
+      "type": "object",
+      "properties": {
+        "cognitive": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "emotional": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "behavioral": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "somatic": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "perceptual": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "differential_diagnosis": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "common_comorbidities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "treatments": {
+      "type": "object",
+      "properties": {
+        "first_line_psychotherapy": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "first_line_pharmacotherapy": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "adjunctive_approaches": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "body_based_interventions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence_quality": {
+          "type": "string",
+          "enum": [
+            "Strong (RCT/Meta-analysis)",
+            "Moderate (Multiple RCTs)",
+            "Emerging (Pilot studies)",
+            "Expert consensus"
+          ]
+        }
+      }
+    },
+    "prognosis": {
+      "type": "string"
+    },
+    "risk_factors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "protective_factors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "cultural_considerations": {
+      "type": "string"
+    },
+    "related_modules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "citation": {
+            "type": "string"
+          },
+          "doi": {
+            "type": "string"
+          },
+          "open_access": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "mediken_version": {
+      "type": "string"
+    },
+    "last_updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "attribution": {
+      "type": "string",
+      "const": "Constructed and Owned by Vecêstá.co"
+    }
+  }
+}

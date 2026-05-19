@@ -1,0 +1,52 @@
+{
+  "attribution": "Constructed and Owned by Vecêstá.co",
+  "disorders": [
+    {
+      "id": "DIS-MDD-0001",
+      "title": "Major Depressive Disorder",
+      "icd11_code": "6A70",
+      "category": "Mood Disorders",
+      "description": "Major Depressive Disorder (MDD) is a severe mental health condition characterized by persistent feelings of sadness, hopelessness, and a loss of interest or pleasure in activities (anhedonia). It significantly impairs an individual's ability to function in daily life, affecting sleep, appetite, energy levels, and cognitive processing. MDD is considered a systemic disorder involving neuroendocrine, inflammatory, and neuroplastic dysregulation.",
+      "diagnostic_criteria_summary": {
+        "duration_requirement": "2 weeks",
+        "core_features": ["Depressed mood", "Anhedonia", "Fatigue", "Sleep disturbance", "Worthlessness"],
+        "exclusion_criteria": ["Bipolar disorder", "Substance use", "Medical condition"]
+      },
+      "epidemiology": {
+        "global_prevalence": "3.8%",
+        "gender_ratio": "2:1 (Female:Male)",
+        "typical_age_of_onset": "Late 20s"
+      },
+      "etiology": {
+        "biological": ["Monoamine dysregulation", "Neuroinflammation", "HPA overactivity"],
+        "psychological": ["Beck's Triad", "ACEs", "Learned helplessness"],
+        "social": ["Poverty", "Isolation", "Chronic stress"]
+      },
+      "neuroscience_correlates": {
+        "brain_regions_implicated": ["Hippocampus", "DLPFC", "Amygdala"],
+        "neurotransmitter_systems": ["NT-5HT-0001", "NT-NE-0001", "NT-DA-0001"],
+        "neuroimaging_findings": "Reduced hippocampal volume, DMN hyperconnectivity"
+      },
+      "symptoms": {
+        "cognitive": ["Poor concentration", "Indecisiveness"],
+        "emotional": ["Sadness", "Hopelessness"],
+        "behavioral": ["Social withdrawal"],
+        "somatic": ["Aches", "Digestive issues"]
+      },
+      "differential_diagnosis": ["Bipolar disorder", "Hypothyroidism", "Adjustment disorder"],
+      "treatments": {
+        "first_line_psychotherapy": ["CBT", "IPT", "BA"],
+        "first_line_pharmacotherapy": ["SSRIs", "SNRIs"],
+        "body_based_interventions": ["Exercise", "Vagal breathing"],
+        "evidence_quality": "Strong (RCT/Meta-analysis)"
+      },
+      "prognosis": "Highly treatable but often recurrent.",
+      "cultural_considerations": "Symptoms often somatized in non-Western cultures.",
+      "related_modules": ["serotonin", "hpa_axis", "cbt"],
+      "references": [
+        { "citation": "APA (2022) DSM-5-TR", "doi": "10.1176/appi.books.9780890425787", "open_access": false }
+      ],
+      "attribution": "Constructed and Owned by Vecêstá.co"
+    }
+  ]
+}

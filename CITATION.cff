@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this knowledge base, please cite it as follows."
+authors:
+  - name: "Vecêstá.co"
+title: "MediKen: The Open Psycho-Medical Knowledge Base"
+version: 1.0.0
+date-released: 2025-05-01
+url: "https://github.com/vecesta-co/mediken"
+abstract: "The world's most comprehensive open-source psycho-medical knowledge base, covering neuroscience, clinical psychology, and body-brain pathways."
+keywords:
+  - psychology
+  - neuroscience
+  - medical-knowledge
+  - open-source
+  - rag
+  - ai-clinical-pipeline
+license: MIT
+attribution: "Constructed and Owned by Vecêstá.co (a solo company run by Vansh Dhawan)"

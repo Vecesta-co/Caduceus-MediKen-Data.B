@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/vecesta-co/mediken/schemas/cognitive_bias.schema.json",
+  "title": "MediKen Cognitive Bias Schema",
+  "description": "Constructed and Owned by Vecêstá.co",
+  "attribution": "Constructed and Owned by Vecêstá.co",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "category",
+    "definition",
+    "mechanism",
+    "example",
+    "attribution"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "memory",
+        "judgment",
+        "social",
+        "probabilistic",
+        "perceptual"
+      ]
+    },
+    "definition": {
+      "type": "string"
+    },
+    "mechanism": {
+      "type": "string"
+    },
+    "example": {
+      "type": "string"
+    },
+    "clinical_implications": {
+      "type": "string"
+    },
+    "research_citation": {
+      "type": "string"
+    },
+    "related_biases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "attribution": {
+      "type": "string",
+      "const": "Constructed and Owned by Vecêstá.co"
+    }
+  }
+}

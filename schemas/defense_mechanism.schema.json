@@ -1,0 +1,55 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/vecesta-co/mediken/schemas/defense_mechanism.schema.json",
+  "title": "MediKen Defense Mechanism Schema",
+  "description": "Constructed and Owned by Vecêstá.co",
+  "attribution": "Constructed and Owned by Vecêstá.co",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "maturity_level",
+    "definition",
+    "example",
+    "attribution"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "maturity_level": {
+      "type": "string",
+      "enum": [
+        "mature",
+        "neurotic",
+        "immature",
+        "psychotic"
+      ]
+    },
+    "definition": {
+      "type": "string"
+    },
+    "example": {
+      "type": "string"
+    },
+    "clinical_significance": {
+      "type": "string"
+    },
+    "associated_disorders": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "therapeutic_approach": {
+      "type": "string"
+    },
+    "attribution": {
+      "type": "string",
+      "const": "Constructed and Owned by Vecêstá.co"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attribution": "Constructed and Owned by Vecêstá.co",
+  "brain_regions": [
+    {
+      "id": "BR-PFC-0001",
+      "name": "Prefrontal Cortex",
+      "lobes_system": ["Frontal Lobe"],
+      "primary_functions": ["Executive function", "Planning", "Emotional regulation"],
+      "connected_regions": ["Amygdala", "Hippocampus", "Basal Ganglia"],
+      "psychological_roles": ["Top-down regulation", "Decision making"],
+      "attribution": "Constructed and Owned by Vecêstá.co"
+    }
+  ]
+}
